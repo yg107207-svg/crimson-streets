@@ -1,0 +1,22 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/world.gd" id="1_world"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/sedan.tscn" id="3_sedan"]
+[ext_resource type="PackedScene" path="res://scenes/sports_car.tscn" id="4_sports_car"]
+[ext_resource type="PackedScene" path="res://scenes/truck.tscn" id="5_truck"]
+
+[node name="BayviewCity" type="Node3D"]
+script = ExtResource("1_world")
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector3(0, 0.05, 0)
+
+[node name="Sedan" parent="." instance=ExtResource("3_sedan")]
+position = Vector3(3, 1, 0)
+
+[node name="SportsCar" parent="." instance=ExtResource("4_sports_car")]
+position = Vector3(0, 1, 12)
+
+[node name="Truck" parent="." instance=ExtResource("5_truck")]
+position = Vector3(0, 1, -12)
